@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: tripasapucarana
+    env: docker
+    dockerfilePath: ./Dockerfile
+    branch: main
+    plan: free
+databases:
+  - name: tripasapucarana-db
+    plan: free
